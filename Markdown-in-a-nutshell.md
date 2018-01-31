@@ -5,7 +5,7 @@ To create an inline link, create a set of parentheses immediately after the brac
 
 To create a reference link, use two sets of square brackets. [[my internal link|internal-ref]] will link to the internal reference internal-ref.
 
-Asterisks (\*) and underscores (\_) are treated as emphasis and are wrapped with an <em> tag, which usually displays as italics in most browsers. Double asterisks (\*\*) or double underscores (\_\_) are treated as bold using the \<strong\> tag. To create italic or bold text, simply wrap your words in single/double asterisks/underscores. For example, \*\*My double emphasis text\*\* becomes **My double emphasis text**, and \*My single emphasis text\* becomes *My single emphasis text.*
+Asterisks (\*) and underscores (\_) are treated as emphasis and are wrapped with an \<em\> tag, which usually displays as italics in most browsers. Double asterisks (\*\*) or double underscores (\_\_) are treated as bold using the \<strong\> tag. To create italic or bold text, simply wrap your words in single/double asterisks/underscores. For example, \*\*My double emphasis text\*\* becomes **My double emphasis text**, and \*My single emphasis text\* becomes *My single emphasis text.*
 
 To create inline spans of code, simply wrap the code in backticks (`). Markdown will turn `myFunction` into myFunction.
 
