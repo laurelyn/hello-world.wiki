@@ -1,6 +1,6 @@
-[[Todoist]]
-@labels  
-#projects  
+[[Todoist]]  
+@labels   
+#projects   
 Use labels to track:  
 * context
 * status
