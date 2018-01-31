@@ -7,6 +7,7 @@ F5 Sentence case
 
 [[Windows]]
 wmic os get lastbootuptime
+
 0x800719E4 ERROR_LOG_FULL
 Log space is exhausted.
 
