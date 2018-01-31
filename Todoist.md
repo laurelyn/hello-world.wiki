@@ -1,5 +1,5 @@
-[[Home]]
-[[Todoist]]  
+[[Home]]  
+[[Todoist]]   
 @labels   
 #projects   
 Use labels to track:  
