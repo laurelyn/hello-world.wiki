@@ -1,3 +1,4 @@
+[[Home]]
 [[Todoist]]  
 @labels   
 #projects   
