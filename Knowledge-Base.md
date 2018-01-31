@@ -34,11 +34,11 @@ In the Start Search field type in cmd
 Right click cmd.exe and choose 'Run as administrator'. Agree to the UAC prompt.
 
 At the prompt, type in the below exactly as written, including the spaces, pushing Enter after each command
-
+`
 cd /d %SystemRoot%\System32\SMI\Store\Machine
 attrib -s -h \*
 del \*.blf
 del \*.regtrans-ms
 exit
-
+`
 Restart the computer now and see if it can update. 
