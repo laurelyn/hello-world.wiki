@@ -1,22 +1,4 @@
-[[Todoist]]
-@labels
-#projects
-Use labels to track:
-* context
-* status
-* assignee
-* location
-* tools
-
-Useful labels:
-@home
-@work
-@waiting
-@in_progress
-@later
-@delegated
-@phonecalls
-@someday
+[[Todoist]]  
 
 [[UltraEdit]]
 ALT-F5 UPPER CASE
@@ -35,10 +17,10 @@ Right click cmd.exe and choose 'Run as administrator'. Agree to the UAC prompt.
 
 At the prompt, type in the below exactly as written, including the spaces, pushing Enter after each command
 `
-cd /d %SystemRoot%\System32\SMI\Store\Machine
-attrib -s -h \*
-del \*.blf
-del \*.regtrans-ms
-exit
+cd /d %SystemRoot%\System32\SMI\Store\Machine  
+attrib -s -h \*  
+del \*.blf  
+del \*.regtrans-ms  
+exit  
 `
 Restart the computer now and see if it can update. 
